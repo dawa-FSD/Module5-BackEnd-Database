@@ -1,0 +1,38 @@
+
+erDiagram
+    COURIERS ||--o{ ORDERS : delivers
+    CUSTOMERS ||--o{ ORDERS : places
+    RESTAURANTS ||--o{ ORDERS : receives
+    ORDERS ||--o| PAYOUTS : generates
+
+    COURIERS {
+        string courier_id PK
+        string courier_name
+        string courier_phone
+    }
+
+    CUSTOMERS {
+        string customer_id PK
+        string customer_name
+    }
+
+    RESTAURANTS {
+        string restaurant_id PK
+        string restaurant_name
+    }
+
+    ORDERS {
+        string order_id PK
+        string courier_id FK
+        string customer_id FK
+        string restaurant_id FK
+        date order_date
+    }
+
+    PAYOUTS {
+        string payout_id PK
+        string order_id FK
+        decimal delivery_fee
+        decimal bonus
+        string payout_status
+    }

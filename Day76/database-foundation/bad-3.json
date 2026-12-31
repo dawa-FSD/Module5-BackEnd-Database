@@ -1,0 +1,26 @@
+{
+  "orderId": "ord_4192",
+  "placedAt": "2026-03-14T08:22:41Z",
+  "status": "pending",
+  "customer": {
+    "name": "Almaz Bekele",
+    "phone": "+251911234567"
+  },
+  "area": "Bole",
+  "items": [
+    {
+      "sku": "doro-wat",
+      "qty": 0,
+      "unitSantim": 32000
+    },
+    {
+      "sku": "tibs-special",
+      "qty": 1,
+      "unitSantim": 28500
+    }
+  ],
+  "deliveryFeeSantim": 5000,
+  "totalSantim": 97500,
+  "note": null,
+  "currency": "ETB"
+}
